@@ -4,13 +4,17 @@
 
 ## 下载与安装
 
-前往本仓库右侧 **[Releases · v1.2](https://github.com/CuilbNacl/PrismSlab/releases/tag/v1.2)** 下载独立安装程序：
+前往本仓库右侧 **[Releases · v1.3](https://github.com/CuilbNacl/PrismSlab/releases/tag/v1.3)** 下载独立安装程序：
 
-- **`PrismSlab-Setup-v1.2.exe`**（Windows 10 / 11 x64，独立自包含安装包）
+- **`PrismSlab-Setup-v1.3.exe`**（Windows 10 / 11 x64，独立自包含安装包）
 
 ### 绿色自包含安装与彻底卸载
 - **全部依赖与用户数据留在安装目录内**：`.NET` 运行时、程序文件、WebView2 缓存与本地自定义预设全部保存在所选安装目录（默认首选非系统盘，如 `D:\PrismSlab`），不向 C 盘 `AppData` 写入应用数据。
 - **彻底无残留卸载**：支持在 Windows「设置 → 应用 → 已安装的应用」或直接运行安装目录下的 `Uninstall.exe` 一键卸载；卸载时自动关闭运行中的相关进程，清理快捷方式、注册表卸载项、内置 `UserData` 与安装目录。
+
+## v1.3 更新
+
+本次更新改善了暗色背景下透明亚克力的高光和反射，减少跨窗光条断层。环境贴图加载更稳定，切换预设时会保留最新选择。改进了 EXR 文件检查和大图导入提示，导出期间锁定预设选择。
 
 ## 主要功能
 
